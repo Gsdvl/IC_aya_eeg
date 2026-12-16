@@ -24,8 +24,6 @@ O trabalho avalia se a potência relativa em quatro bandas de frequência (**del
 ├── fig4B_arsq.png                                            # Figura referente às análises do ARSQ
 ├── linear_analysis.ipynb                                     # Modelagem preditiva com Regressão Linear (LOO-CV e redução de dimensionalidade)
 ├── random_forest_analysis.ipynb                              # Modelagem preditiva com Random Forest (LOO-CV e redução de dimensionalidade)
-├── Relatório — Análise de Modelos Lineares com LOO-CV.pdf    # Relatório em PDF da análise com modelos lineares
-├── Relatório — Análise de Modelos Random Forest com LOO-CV.pdf # Relatório em PDF da análise com Random Forest
 ├── relatorio_analise_linear.html                             # Relatório HTML gerado para a análise linear
 ├── relatorio_analise_random_forest.html                      # Relatório HTML gerado para a análise com Random Forest
 └── README.md                                                 # Documentação do repositório
@@ -62,8 +60,6 @@ This study evaluates whether relative power across four frequency bands (**delta
 ├── fig4B_arsq.png                                            # Figure for ARSQ analyses
 ├── linear_analysis.ipynb                                     # Predictive modeling with Linear Regression (LOO-CV and dimensionality reduction)
 ├── random_forest_analysis.ipynb                              # Predictive modeling with Random Forest (LOO-CV and dimensionality reduction)
-├── Relatório — Análise de Modelos Lineares com LOO-CV.pdf    # PDF report for linear model analysis
-├── Relatório — Análise de Modelos Random Forest com LOO-CV.pdf # PDF report for Random Forest analysis
 ├── relatorio_analise_linear.html                             # Generated HTML report for linear analysis
 ├── relatorio_analise_random_forest.html                      # Generated HTML report for Random Forest analysis
 └── README.md                                                 # Repository documentation
