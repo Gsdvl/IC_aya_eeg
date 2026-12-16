@@ -1,3 +1,7 @@
+[Português](#análise-preditiva-de-experiências-subjetivas-sob-efeito-de-ayahuasca-através-de-eletroencefalografia-eeg) | [English](#predictive-analysis-of-subjective-experiences-under-the-effect-of-ayahuasca-via-electroencephalography-eeg)
+
+---
+
 # Análise Preditiva de Experiências Subjetivas sob Efeito de Ayahuasca através de Eletroencefalografia (EEG)
 
 Este repositório contém o código-fonte das análises e os relatórios gerados (em HTML e PDF) para a investigação sobre a predição de aspectos subjetivos da experiência com ayahuasca a partir de medidas espectrais do EEG basal (+0h).
@@ -25,6 +29,14 @@ O trabalho avalia se a potência relativa em quatro bandas de frequência (**del
 ├── relatorio_analise_linear.html                             # Relatório HTML gerado para a análise linear
 ├── relatorio_analise_random_forest.html                      # Relatório HTML gerado para a análise com Random Forest
 └── README.md                                                 # Documentação do repositório
+```
+
+## Tecnologias Utilizadas
+
+* **Linguagem:** Python
+* **Manipulação de Dados e Estatística:** Pandas, NumPy, SciPy, Statsmodels
+* **Aprendizado de Máquina e Redução de Dimensionalidade:** Scikit-learn, UMAP-learn
+* **Visualização e Relatórios:** Matplotlib, Jupyter Notebooks, HTML / PDF
 
 ---
 
@@ -55,3 +67,11 @@ This study evaluates whether relative power across four frequency bands (**delta
 ├── relatorio_analise_linear.html                             # Generated HTML report for linear analysis
 ├── relatorio_analise_random_forest.html                      # Generated HTML report for Random Forest analysis
 └── README.md                                                 # Repository documentation
+```
+
+## Tech Stack
+
+* **Language:** Python
+* **Data Manipulation & Statistics:** Pandas, NumPy, SciPy, Statsmodels
+* **Machine Learning & Dimensionality Reduction:** Scikit-learn, UMAP-learn
+* **Visualization & Reporting:** Matplotlib, Jupyter Notebooks, HTML / PDF
